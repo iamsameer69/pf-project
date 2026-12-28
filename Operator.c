@@ -303,6 +303,7 @@ int Operator()
             printf("\n========================================\n");
             printf(" Exiting Operator System. Goodbye!\n");
             printf("========================================\n");
+            return 0;
             break;
 
         default:
